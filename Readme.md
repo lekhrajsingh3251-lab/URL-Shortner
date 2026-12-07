@@ -1,1 +1,1 @@
-A URL Shortener made using Python.
+A simple URL Shortener made using Python.
